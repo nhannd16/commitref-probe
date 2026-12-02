@@ -1,5 +1,5 @@
 package com.fleet.probe;
 
 public class BetaRoute {
-    public String label() { return "b1"; }
+    public String label() { return "b2"; }
 }
